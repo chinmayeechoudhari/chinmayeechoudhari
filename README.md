@@ -36,11 +36,11 @@ enjoys:       building things that are useful and nice to look at
 | TimetablePro | Constraint solving and full-stack design |
 | ETAFlow | The MLOps lifecycle, from data versioning to monitoring |
 | PCA Studio | The maths under a model, written by hand |
-| CampusPing | Working with LLMs responsibly: privacy, review and evaluation |
+| CampusPing | Responsible LLM use, database security, APIs and scheduled jobs |
 
 **Proof of work in progress:** I keep a [learning log](https://github.com/chinmayeechoudhari/CampusPing/blob/main/LEARNING_LOG.md) of decisions, bugs and fixes while building CampusPing.
 
-**Next on my list:** database security, APIs and deploying CampusPing for a real pilot.
+**Next on my list:** deploying CampusPing for a real pilot and measuring how well it extracts.
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
@@ -111,13 +111,23 @@ Principal Component Analysis on images, written from scratch in Python. Upload p
 
 ### [CampusPing](https://github.com/chinmayeechoudhari/CampusPing)
 
-Important college circulars get buried in group chats. CampusPing reads them, pulls out dates and actions, and shows each student what applies to them, **and why**. Staff approve every AI draft before it goes out.
+Important college circulars get buried in group chats. CampusPing turns them into a personal feed that shows each student what to do, by when, **and why it applies to them**, then reminds them on Telegram. AI only drafts; staff approve every notice.
+
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#E6EBDD','primaryBorderColor':'#6F8763','primaryTextColor':'#34432F','lineColor':'#9CAF88'}}}%%
+flowchart LR
+    A[Circular] --> B[AI draft] --> C[Staff approval] --> D[Personal feed] --> E[Reminder]
+```
 
 - [x] Audience matching with clear reasons
 - [x] AI extraction with a privacy check and staff review
 - [x] PDF reading and an evaluation harness
-- [ ] Database and login
-- [ ] API, Telegram reminders and deployment
+- [x] Supabase database, login and Row Level Security
+- [x] FastAPI backend
+- [x] Telegram linking and daily reminders
+- [ ] Deployment and published evaluation results
+
+`Python` `Streamlit` `FastAPI` `Supabase` `Gemini` `Pydantic` `GitHub Actions`
 
 ## ☕ Practice corner
 
@@ -146,6 +156,8 @@ I’m working through **Data Structures and Algorithms in Java** across three pr
 ![React](https://img.shields.io/badge/React-B7C4A8?style=flat-square&logo=react&logoColor=34432F)
 ![MLflow](https://img.shields.io/badge/MLflow-9CAF88?style=flat-square&logo=mlflow&logoColor=34432F)
 ![Docker](https://img.shields.io/badge/Docker-9CAF88?style=flat-square&logo=docker&logoColor=34432F)
+![Streamlit](https://img.shields.io/badge/Streamlit-B7C4A8?style=flat-square&logo=streamlit&logoColor=34432F)
+![Supabase](https://img.shields.io/badge/Supabase-9CAF88?style=flat-square&logo=supabase&logoColor=34432F)
 
 </div>
 
